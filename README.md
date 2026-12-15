@@ -27,10 +27,13 @@ Differences beetwen **Other Macros** ***Luminosity*** and ***Photon*** are liste
 # FAQ
 
 **Q: Does Luminosity inject any code into Roblox itself?**
+
 *No.* It only ever reads the memory from Roblox's instance.
 
 **Q: Does it support Android, Linux or MacOS?**
+
 It doesnt support Linux and Mac *yet*. We're not so sure about *Android* though, neither are we sure about Mac and Linux releae dates.
 
 **Q: Is it free?**
+
 As said previously, by itself it is 100% *Free*, With Photon going from 1$ to 5$ if not 10$ for lifetime.
